@@ -1,0 +1,17 @@
+{
+  "name": "fundedspark-public-portal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FundedSpark Public Portal monorepo for BrainyBeam Technologies",
+  "scripts": {
+    "dev": "concurrently -k -n CLIENT,SERVER -c cyan,green \"npm --prefix client run dev\" \"npm --prefix server run dev\"",
+    "client": "npm --prefix client run dev",
+    "server": "npm --prefix server run dev",
+    "build": "npm --prefix client run build",
+    "lint": "npm --prefix client run lint",
+    "test:server": "npm --prefix server test"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}
